@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "人生資源站｜台南小嫂 Erica",
+    "description": "整理實用資訊，陪你面對生活、職場與收入轉換的挑戰。"
+  },
+  "hero": {
+    "eyebrow": "Resources",
+    "title": "人生資源站",
+    "description": "整理實用資訊，陪你面對生活、職場與收入轉換的挑戰。",
+    "image": "assets/images/resources/resources-banner.jpg",
+    "imageAlt": "Erica 在筆電前整理資源，旁邊有貓咪陪伴",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "filter-list",
+      "eyebrow": "Find",
+      "title": "依需求找資源",
+      "description": "可依分類或關鍵字快速篩選。",
+      "categories": [
+        "婦女補助",
+        "職訓課程",
+        "職場霸凌",
+        "中高齡就業",
+        "創業資源"
+      ],
+      "items": [
+        {
+          "id": "funding",
+          "title": "婦女補助",
+          "description": "先用一篇溫暖整理文，看懂婦女再就業、補助與職場支持資源。",
+          "icon": "❤",
+          "href": "content.html?page=resource-women-support",
+          "linkLabel": "閱讀整理文章",
+          "category": "婦女補助",
+          "meta": null,
+          "tags": [
+            "補助",
+            "再就業"
+          ]
+        },
+        {
+          "id": "training",
+          "title": "職訓課程",
+          "description": "整理職訓查詢方式與學習前準備，陪你從一門課開始累積技能。",
+          "icon": "📖",
+          "href": "content.html?page=resource-training",
+          "linkLabel": "閱讀整理文章",
+          "category": "職訓課程",
+          "meta": null,
+          "tags": [
+            "課程",
+            "技能"
+          ]
+        },
+        {
+          "id": "bullying",
+          "title": "職場霸凌",
+          "description": "遇到不合理對待時，先整理紀錄、照顧自己，再找到正式求助管道。",
+          "icon": "🛡",
+          "href": "content.html?page=resource-workplace-bullying",
+          "linkLabel": "閱讀整理文章",
+          "category": "職場霸凌",
+          "meta": null,
+          "tags": [
+            "職場",
+            "權益"
+          ]
+        },
+        {
+          "id": "middle-age",
+          "title": "中高齡就業",
+          "description": "重新開始不嫌晚，先整理工作經驗、體力節奏與 45+ 官方資源。",
+          "icon": "人",
+          "href": "content.html?page=resource-middle-age-employment",
+          "linkLabel": "閱讀整理文章",
+          "category": "中高齡就業",
+          "meta": null,
+          "tags": [
+            "就業",
+            "轉職"
+          ]
+        },
+        {
+          "id": "startup",
+          "title": "創業資源",
+          "description": "想增加收入或小規模創業，先看懂研習、諮詢與官方支持管道。",
+          "icon": "✦",
+          "href": "content.html?page=resource-startup",
+          "linkLabel": "閱讀整理文章",
+          "category": "創業資源",
+          "meta": null,
+          "tags": [
+            "創業",
+            "第二收入"
+          ]
+        }
+      ],
+      "gridClass": "five"
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "找資源前先知道",
+      "description": "先釐清需求，再找對管道。",
+      "items": [
+        {
+          "question": "我不知道自己適合哪一類資源？",
+          "answer": "先從目前最急迫的問題開始：生活費、工作、健康、法律權益或技能學習。"
+        },
+        {
+          "question": "網站資訊可以取代正式諮詢嗎？",
+          "answer": "不行。本網站提供方向整理，實際資格與申請仍需以官方公告為準。"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

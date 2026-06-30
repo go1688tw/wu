@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "90 天健康檢測｜台南小嫂 Erica",
+    "description": "用三個階段重新理解身體訊號，從每天一點點開始建立可以持續的健康節奏。"
+  },
+  "hero": {
+    "eyebrow": "Health Check",
+    "title": "90 天健康檢測",
+    "description": "不是急著改變，而是陪你一步一步認識自己、建立小習慣，看見身體與生活慢慢累積的變化。",
+    "image": "assets/images/health-check/health-check-banner.jpg",
+    "imageAlt": "Erica 抱著筆記本的 90 天健康檢測主視覺",
+    "primaryButton": {
+      "label": "開始90天健康檢測",
+      "href": "contact.html"
+    },
+    "secondaryButton": {
+      "label": "了解健康管理",
+      "href": "health-management.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "timeline",
+      "className": "health-check-process",
+      "eyebrow": "Process",
+      "title": "90 天怎麼走",
+      "description": "種子、嫩芽到大樹，陪你用三個階段慢慢累積。",
+      "items": [
+        {
+          "title": "🌱 第一階段｜認識現在的自己（Day 1）",
+          "description": "先了解現在的自己。\n\n改變不用急著開始。先花幾分鐘，了解目前的生活狀態。\n\n透過90天健康檢測，整理自己的作息時間、飲食習慣、疲勞程度、壓力狀況、睡眠品質、運動習慣與日常生活型態。"
+        },
+        {
+          "title": "🌿 第二階段｜每天一點點改變（Day 2～60）",
+          "description": "從每天一點點開始。\n\n健康不需要一次做到100分。每天一個小改變，往往比短時間的大改變更容易持續。\n\n可以從喝水、蛋白質、睡眠、活動量與情緒照顧開始。改變不用很大，持續，比完美更重要。"
+        },
+        {
+          "title": "🌳 第三階段｜看見自己的成長（Day 61～90）",
+          "description": "看見自己的改變。\n\n90天後，再次回頭看看自己。或許不是每件事情都變得完美，但你可能已經發現精神、體力、睡眠、情緒、壓力調適與生活節奏都開始有一點不一樣。\n\n健康不是一場短跑，而是一段持續累積的旅程。"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "className": "health-check-fit",
+      "eyebrow": "For You",
+      "title": "🌱 適合哪些人？",
+      "description": "如果你有以下其中一種情況，或許可以先從 90 天健康檢測開始，了解目前的生活狀態。",
+      "cards": [
+        {
+          "title": "😴 常常覺得疲勞",
+          "description": "睡了很久，還是覺得沒有休息到。白天容易沒精神、注意力不集中。工作一整天，回到家只想躺著。",
+          "icon": "",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "⚖️ 體態一直卡關",
+          "description": "明明已經少吃，體重卻沒有明顯變化。總是在減重與復胖之間反覆循環。想改善體態，卻不知道該從哪裡開始。",
+          "icon": "",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "🌿 想重新建立健康習慣",
+          "description": "不想再靠節食、挨餓或極端方式減重。希望找到自己可以長期維持的生活方式。想慢慢照顧身體，而不是追求短暫效果。",
+          "icon": "",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "💼 工作忙碌、壓力大",
+          "description": "經常忙到忘記吃飯或喝水。作息不規律，睡眠品質不好。常覺得生活被工作追著跑。",
+          "icon": "",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "🌸 更想照顧自己",
+          "description": "希望改善生活品質，而不是只看體重數字。想了解自己的生活習慣有哪些可以調整。想開始改變，卻不知道第一步該怎麼走。",
+          "icon": "",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "className": "health-check-gentle-cta",
+      "eyebrow": "不用追求完美，只要願意開始",
+      "title": "90 天健康檢測不是考試，也沒有標準答案。",
+      "description": "它只是陪你一起整理目前的生活狀態，從每天一點點改變開始，慢慢建立更適合自己的健康習慣。特別適合 40～60 歲，希望改善健康、重新找回生活節奏的朋友。",
+      "primaryButton": {
+        "label": "開始90天健康檢測",
+        "href": "contact.html"
+      }
+    },
+    {
+      "type": "cards",
+      "className": "health-check-habits",
+      "gridClass": "five",
+      "eyebrow": "Daily Steps",
+      "title": "每天一點點，可以從這裡開始",
+      "description": "不追求一次到位，先找到自己願意持續的方式。",
+      "cards": [
+        {
+          "title": "補充足夠水分",
+          "description": "每天記錄喝水量，依自己的生活習慣慢慢增加。",
+          "icon": "💧",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "留意蛋白質攝取",
+          "description": "每餐適量攝取優質蛋白質，幫助維持日常營養均衡。",
+          "icon": "🥚",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "建立規律睡眠",
+          "description": "固定睡覺與起床時間，睡前減少長時間使用3C產品。",
+          "icon": "🌙",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "增加日常活動量",
+          "description": "多走路、爬樓梯、做伸展，找到自己願意持續的活動方式。",
+          "icon": "🚶",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "照顧自己的情緒",
+          "description": "每天留一些時間給自己，練習放慢步調，也允許自己適時休息。",
+          "icon": "😊",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "className": "health-check-results",
+      "eyebrow": "Review",
+      "title": "90天後，回頭看看自己的變化",
+      "description": "進步不一定很巨大，但每一點累積都值得被看見。",
+      "cards": [
+        {
+          "title": "精神比以前好一些",
+          "description": "開始比較能察覺身體的狀態，也知道什麼時候該休息。",
+          "icon": "✓",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "比較有體力",
+          "description": "日常活動、工作節奏與生活安排，慢慢有了更穩定的支撐。",
+          "icon": "✓",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "睡眠品質慢慢改善",
+          "description": "透過固定作息與睡前習慣，讓身體有機會重新找回節奏。",
+          "icon": "✓",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "情緒比較穩定",
+          "description": "練習放慢步調後，壓力也可能變得比較容易調適。",
+          "icon": "✓",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "生活開始有自己的節奏",
+          "description": "不再只靠硬撐，而是用更適合自己的方式持續前進。",
+          "icon": "✓",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "完成90天後",
+      "title": "歡迎再次填寫健康檢測",
+      "description": "比較前後的變化，也可以與 Erica 一起討論下一步的健康規劃。你不需要一次變完美，只要開始看見自己，就已經在往前走。",
+      "primaryButton": {
+        "label": "開始90天健康檢測",
+        "href": "contact.html"
+      },
+      "secondaryButton": {
+        "label": "加入 Erica 的 LINE",
+        "href": "join-line.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

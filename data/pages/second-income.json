@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": "第二收入｜台南小嫂 Erica",
+    "description": "第二收入不是一夜致富，而是讓人生多一個選項。"
+  },
+  "hero": {
+    "eyebrow": "Second Income",
+    "title": "第二收入",
+    "description": "第二收入不是一夜致富，而是讓人生多一個選項。",
+    "image": "assets/images/second-income/side-income.jpg",
+    "imageAlt": "第二收入示意圖",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "eyebrow": "Mindset",
+      "title": "從四個方向開始",
+      "description": "先理解，再選擇適合自己的行動。",
+      "cards": [
+        {
+          "id": "my-story",
+          "title": "我的故事",
+          "description": "從一份薪水到開始嘗試新可能。",
+          "icon": "☕",
+          "href": "about.html",
+          "linkLabel": "認識 Erica",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "second-income-mindset",
+          "title": "第二收入觀念",
+          "description": "不是投機，而是學會配置時間與技能。",
+          "icon": "💡",
+          "href": "content.html?page=article-second-income",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "learning-growth",
+          "title": "學習成長",
+          "description": "用小步驟累積可變現的能力。",
+          "icon": "📖",
+          "href": "content.html?page=resource-training",
+          "linkLabel": "閱讀整理文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "build-for-yourself",
+          "title": "為自己打拼",
+          "description": "不等別人安排，也能慢慢建立選擇權。",
+          "icon": "✦",
+          "href": "content.html?page=resource-startup",
+          "linkLabel": "閱讀整理文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "常見疑問",
+      "description": "先把期待放回現實。",
+      "items": [
+        {
+          "question": "我沒有很多時間也能開始嗎？",
+          "answer": "可以，但要從很小的任務開始，例如每週固定 2 小時學習或整理內容。"
+        },
+        {
+          "question": "第二收入一定要創業嗎？",
+          "answer": "不一定。兼職、接案、內容、社群、課程、合作都可能是形式。"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

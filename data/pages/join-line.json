@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "加入 Erica 的 LINE｜台南小嫂 Erica",
+    "description": "加入好友，獲得健康檢測提醒、資源整理與最新文章通知。"
+  },
+  "hero": {
+    "eyebrow": "LINE",
+    "title": "加入 Erica 的 LINE",
+    "description": "加入好友，獲得健康檢測提醒、資源整理與最新文章通知。",
+    "image": "assets/images/line/line-phone.jpg",
+    "imageAlt": "加入 Erica 的 LINE示意圖",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "eyebrow": "Benefits",
+      "title": "加入後可以獲得",
+      "description": "把重要資訊送到你手上。",
+      "cards": [
+        {
+          "title": "免費健康檢測提醒",
+          "description": "用簡單問題盤點目前狀態。",
+          "icon": "☑",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "資源整理通知",
+          "description": "補助、職訓、職場與創業資源。",
+          "icon": "📌",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "最新文章更新",
+          "description": "健康、職場、收入與人生選擇。",
+          "icon": "✉",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "專屬活動提醒",
+          "description": "未來課程、直播或聚會優先通知。",
+          "icon": "LINE",
+          "href": null,
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

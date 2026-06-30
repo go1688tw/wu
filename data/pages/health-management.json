@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "健康管理｜台南小嫂 Erica",
+    "description": "把健康變成生活的一部分，而不是短期衝刺。"
+  },
+  "hero": {
+    "eyebrow": "Wellness",
+    "title": "健康管理",
+    "description": "把健康變成生活的一部分，而不是短期衝刺。",
+    "image": "assets/images/health-management/wellness.jpg",
+    "imageAlt": "健康管理示意圖",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "eyebrow": "Topics",
+      "title": "四個健康主題",
+      "description": "從最常見的卡關點開始整理。",
+      "cards": [
+        {
+          "id": "fatigue-management",
+          "title": "疲勞管理",
+          "description": "看懂疲勞訊號，調整睡眠、壓力與營養。",
+          "icon": "☁",
+          "href": "content.html?page=article-fatigue",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "protein-nutrition",
+          "title": "蛋白質營養",
+          "description": "用簡單方式理解蛋白質與日常飲食。",
+          "icon": "◍",
+          "href": "content.html?page=article-menopause",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "menopause-life",
+          "title": "更年期生活",
+          "description": "面對身體變化，建立更溫柔的照顧方式。",
+          "icon": "☘",
+          "href": "content.html?page=article-menopause",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "body-management",
+          "title": "體態管理",
+          "description": "不只看體重，也看精神、肌力與生活品質。",
+          "icon": "↻",
+          "href": "health-check-90.html",
+          "linkLabel": "了解健康檢測",
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "Method",
+      "title": "健康不是一張考卷",
+      "description": "不是要你完美，而是慢慢找回身體的主導權。",
+      "image": "assets/images/health-management/wellness.jpg",
+      "body": "我們先從可執行的小步驟開始：喝水、蛋白質、睡眠、散步、紀錄。每一項都不難，但持續做就會累積成改變。",
+      "points": [
+        "先觀察，不急著責備自己",
+        "用簡單紀錄看出變化",
+        "把健康放回生活情境"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

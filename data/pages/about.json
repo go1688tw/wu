@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "關於 Erica｜台南小嫂 Erica",
+    "description": "從傳統工作到接觸健康管理，從只靠一份薪水，到開始建立第二收入。"
+  },
+  "hero": {
+    "eyebrow": "從生活出發的陪伴",
+    "title": "關於 Erica",
+    "description": "從傳統工作到接觸健康管理，從只靠一份薪水，到開始建立第二收入。",
+    "image": "assets/images/about/about-erica-hero.jpg",
+    "imageAlt": "Erica 與六隻貓在窗邊的關於頁主視覺",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "text",
+      "className": "about-story",
+      "eyebrow": "Story",
+      "title": "嗨，我是 Erica",
+      "description": "我不是營養師，也不是天生就很會做生意的人。",
+      "image": "assets/images/about/about-erica-hero.jpg",
+      "imageAlt": "Erica 與貓咪在溫暖窗邊的生活照片",
+      "body": "以前的我，和很多人一樣。\n\n在傳統產業工作，忙著工作、忙著生活，每天把該做的事情做好。\n\n我和先生在娘家的外燴工作中忙碌，也曾經做過餐飲、服務業等等。\n\n日子看起來很平凡，但我知道那種感覺。\n\n每天都很努力。\n\n卻總覺得生活好像一直在重複。\n\n身體累了，就休息一下。\n\n心累了，就告訴自己再撐一下。\n\n很多人都是這樣一路走過來的。\n\n直到後來，我開始接觸健康管理與營養觀念。\n\n我才慢慢發現，\n\n有些人之所以總是疲憊，不是因為不夠努力。\n\n而是長期忽略了自己的身體。\n\n而有些人之所以對未來迷惘，也不是因為能力不好。\n\n只是一直沒有機會看見更多的選擇。\n\n這幾年，我持續學習健康、營養與自我成長。\n\n一路上接觸了許多不同背景的人。\n\n有人被工作壓得喘不過氣。\n\n有人因為健康亮紅燈才開始改變。\n\n有人想增加收入，卻不知道從哪裡開始。\n\n我發現，\n\n其實大家遇到的問題不一定一樣，\n\n但都在尋找同一件事。\n\n那就是：\n\n希望自己的人生可以過得更好一點。\n\n所以我開始分享自己的經驗。\n\n分享健康。\n\n分享工作。\n\n分享人生。\n\n分享那些讓自己慢慢變好的方法。\n\n我不一定有所有答案。\n\n但如果你最近覺得很累、\n\n對工作感到迷惘、\n\n對未來有些不確定，\n\n希望這個網站整理的資訊與故事，\n\n能陪你一起找到下一步。\n\n因為我一直相信：\n\n人生不是只有一個選項。\n\n有時候，只要換個方向，\n\n人生就會開始不一樣。",
+      "points": []
+    },
+    {
+      "type": "timeline",
+      "className": "about-journey",
+      "eyebrow": "Journey",
+      "title": "我的成長日記",
+      "description": "分享一路走來的學習、跌倒與改變。希望我的經驗，也能陪你找到屬於自己的方向。",
+      "image": "assets/images/about/journey-banner.jpg",
+      "imageAlt": "Erica 在桌前書寫成長日記並有貓咪陪伴",
+      "items": [
+        {
+          "title": "看見身體的提醒",
+          "description": "疲勞、睡不好、沒精神，有時不是忍一忍就好，而是身體正在提醒我們，需要停下來照顧自己。"
+        },
+        {
+          "title": "整理職場與人生",
+          "description": "工作、收入、時間，都值得重新整理。找到適合自己的步調，比一直硬撐更重要。"
+        },
+        {
+          "title": "陪更多人找到方向",
+          "description": "我把一路走來的經驗，整理成文章、資源與陪伴。希望你少走一些彎路，多一點勇氣開始改變。"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "className": "journey-categories",
+      "gridClass": "journey-cards",
+      "eyebrow": "Journey",
+      "title": "人生不是只有一個選項。",
+      "description": "從照顧身體開始，慢慢整理人生，也把走過的路分享給更多需要的人。",
+      "cards": [
+        {
+          "title": "照顧身體",
+          "description": "學會傾聽疲勞、壓力與生活習慣帶來的提醒。",
+          "icon": "🌱",
+          "href": "health-management.html",
+          "linkLabel": "閱讀健康文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "整理人生",
+          "description": "重新思考工作、家庭、時間與自己的平衡。",
+          "icon": "🌱",
+          "href": "workplace-life.html",
+          "linkLabel": "閱讀職場文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "持續成長",
+          "description": "分享一路上的學習、改變與生活體會。",
+          "icon": "🌱",
+          "href": "second-income.html",
+          "linkLabel": "閱讀成長文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "陪伴同行",
+          "description": "把整理好的資源、文章與經驗分享給更多需要的人。",
+          "icon": "🌱",
+          "href": "resources.html",
+          "linkLabel": "查看資源整理",
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

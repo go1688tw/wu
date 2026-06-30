@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "聯絡我｜台南小嫂 Erica",
+    "description": "想聊聊你的狀況、合作或資源交流，歡迎留下訊息。"
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "聯絡我",
+    "description": "想聊聊你的狀況、合作或資源交流，歡迎留下訊息。",
+      "image": "assets/images/ui/contact-banner.jpg",
+      "imageAlt": "Erica 與貓咪的聯絡我主視覺",
+      "primaryButton": {
+      "label": "填寫諮詢表單",
+      "href": "contact.html#cta-form"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "text",
+      "eyebrow": "Message",
+      "title": "你可以先簡單說說你的狀況",
+      "description": "目前表單為靜態展示，可依需求串接 Google Form 或其他表單服務。",
+      "image": "assets/images/ui/contact-banner.jpg",
+      "imageAlt": "Erica 與貓咪的聯絡我圖片",
+      "body": "請透過 LINE 或社群與我聯繫；若要正式上線，可將欄位改接外部表單。",
+      "points": [
+        "健康檢測與生活習慣討論",
+        "職場資源或文章合作",
+        "第二收入與學習資源交流"
+      ]
+    },
+    {
+      "type": "lead-form",
+      "className": "lead-form-section",
+      "eyebrow": "CTA Form",
+      "title": "留下你的需求，讓 Erica 陪你整理下一步",
+      "description": "填寫後資料會寫入 Erica 的 Google 試算表，方便後續追蹤與回覆。"
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Contact",
+      "title": "最快的方式是加入 LINE",
+      "description": "點擊加入後，傳訊息告訴我你目前最想解決的問題。",
+      "primaryButton": {
+        "label": "填寫表單",
+        "href": "contact.html#cta-form"
+      },
+      "secondaryButton": {
+        "label": "回首頁",
+        "href": "index.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

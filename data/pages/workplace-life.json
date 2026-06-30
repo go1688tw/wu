@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "職場人生｜台南小嫂 Erica",
+    "description": "當工作讓你喘不過氣，先把狀況看清楚，再決定下一步。"
+  },
+  "hero": {
+    "eyebrow": "Workplace",
+    "title": "職場人生",
+    "description": "當工作讓你喘不過氣，先把狀況看清楚，再決定下一步。",
+    "image": "assets/images/workplace-life/work-desk.jpg",
+    "imageAlt": "職場人生示意圖",
+    "primaryButton": {
+      "label": "加入 Erica 的 LINE",
+      "href": "join-line.html"
+    },
+    "secondaryButton": {
+      "label": "探索資源",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "eyebrow": "Topics",
+      "title": "職場的三個課題",
+      "description": "心態、權益與選擇，都可以一步步整理。",
+      "cards": [
+        {
+          "id": "workplace-mindset",
+          "title": "職場心態",
+          "description": "面對壓力與比較，找回自己的節奏。",
+          "icon": "◎",
+          "href": "content.html?page=article-workplace-bullying",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "workplace-bullying",
+          "title": "職場霸凌",
+          "description": "辨識不合理對待，學會保存紀錄與求助。",
+          "icon": "🛡",
+          "href": "content.html?page=article-workplace-bullying",
+          "linkLabel": "閱讀文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "id": "work-choice",
+          "title": "工作選擇",
+          "description": "不是只能忍或離職，也可以盤點下一個可能。",
+          "icon": "↗",
+          "href": "content.html?page=resource-training",
+          "linkLabel": "閱讀整理文章",
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "Steps",
+      "title": "遇到職場困境的 5 步驟",
+      "description": "先保護自己，再做決定。",
+      "items": [
+        {
+          "title": "寫下事實",
+          "description": "時間、地點、對話、見證人，越具體越好。"
+        },
+        {
+          "title": "整理影響",
+          "description": "工作、身心、收入與家庭受到哪些影響。"
+        },
+        {
+          "title": "尋求支持",
+          "description": "找可信任的人、正式管道或專業資源。"
+        },
+        {
+          "title": "評估選項",
+          "description": "留下、轉調、申訴、離職或轉職，都需要資訊。"
+        },
+        {
+          "title": "照顧身體",
+          "description": "不要讓壓力長期壓垮健康。"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "primaryButton": {
+        "label": "加入 LINE",
+        "href": "join-line.html"
+      },
+      "secondaryButton": {
+        "label": "聯絡我",
+        "href": "contact.html",
+        "variant": "secondary"
+      }
+    }
+  ]
+}

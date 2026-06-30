@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "title": "人生不是只有一個選項｜台南小嫂 Erica",
+    "description": "陪你一起走出自己的路，整理身體、工作與生活的下一個可能。"
+  },
+  "hero": {
+    "eyebrow": "健康 × 職場 × 第二收入 × 成長",
+    "title": "人生不是只有一個選項",
+    "description": "陪你一起走出自己的路，整理身體、工作與生活的下一個可能。",
+    "image": "assets/images/home/home-journey-hero.jpg",
+    "imageAlt": "Erica 手捧嫩芽的成長陪伴首頁主視覺",
+    "note": "成長、陪伴、改變，從照顧自己開始",
+    "primaryButton": {
+      "label": "90天健康檢測",
+      "href": "health-check-90.html"
+    },
+    "secondaryButton": {
+      "label": "人生資源站",
+      "href": "resources.html",
+      "variant": "secondary"
+    }
+  },
+  "sections": [
+    {
+      "type": "text",
+      "className": "home-about",
+      "eyebrow": "About",
+      "title": "關於 台南小嫂 Erica",
+      "description": "我不是營養師，也不是天生就很會做生意的人。",
+      "image": "assets/images/about/screenshot-about.jpg",
+      "imageAlt": "Erica 的生活故事示意圖",
+      "body": "我是台南小嫂 Erica，和廚師老公 Joe、六隻貓一起生活在台南。因為接觸健康管理與營養觀念，讓我開始重新認識自己的身體。一踏上我發現，很多人卡住的不只是健康，還有工作、收入與人生方向。所以我建立這個網站，希望分享健康、資源與成長故事，陪你一起找到人生新的選擇。",
+      "primaryButton": {
+        "label": "了解我的故事",
+        "href": "about.html"
+      },
+      "points": []
+    },
+    {
+      "type": "cards",
+      "className": "home-resources",
+      "gridClass": "five resource-cards",
+      "eyebrow": "Resources",
+      "title": "你需要的資源，這裡都有",
+      "description": "整理實用資訊，陪你面對生活與職場挑戰。",
+      "cards": [
+        {
+          "title": "90天健康檢測",
+          "description": "了解自己的身體狀況，從檢測開始改變。",
+          "icon": "☑",
+          "href": "health-check-90.html",
+          "linkLabel": "立即檢測",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "婦女補助",
+          "description": "政府補助與資源整理，減輕現實負擔。",
+          "icon": "❤",
+          "href": "content.html?page=resource-women-support",
+          "linkLabel": "查看資源",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "職訓課程",
+          "description": "想學一技之長？這裡有你需要的課程。",
+          "icon": "📖",
+          "href": "content.html?page=resource-training",
+          "linkLabel": "查看課程",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "職場霸凌",
+          "description": "遇到職場困擾？你不是一個人。",
+          "icon": "🛡",
+          "href": "content.html?page=resource-workplace-bullying",
+          "linkLabel": "了解更多",
+          "category": null,
+          "meta": null,
+          "tags": []
+        },
+        {
+          "title": "中高齡就業",
+          "description": "重新開始不嫌晚，整理適合的機會。",
+          "icon": "人",
+          "href": "content.html?page=resource-middle-age-employment",
+          "linkLabel": "探索更多",
+          "category": null,
+          "meta": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "className": "home-latest",
+      "gridClass": "articles-four",
+      "eyebrow": "Latest",
+      "title": "最新文章",
+      "description": "分享健康、工作、人生與收入的實用內容。",
+      "headerButton": {
+        "label": "查看所有文章",
+        "href": "articles.html",
+        "variant": "secondary"
+      },
+      "cards": [
+        {
+          "title": "經常疲勞沒精神？可能是身體在求救",
+          "description": "找出疲勞背後可能原因，從生活習慣開始改善。",
+          "icon": "",
+          "href": "content.html?page=article-fatigue",
+          "linkLabel": "閱讀文章",
+          "category": "健康管理",
+          "meta": "2024-06-18",
+          "tags": [
+            "疲勞",
+            "睡眠"
+          ],
+          "image": "assets/images/articles/screenshot-fatigue.jpg"
+        },
+        {
+          "title": "更年期後變得容易累？3 個營養重點注意",
+          "description": "從營養與作息重新整理身體支持力。",
+          "icon": "",
+          "href": "content.html?page=article-menopause",
+          "linkLabel": "閱讀文章",
+          "category": "健康管理",
+          "meta": "2024-06-15",
+          "tags": [
+            "更年期",
+            "蛋白質"
+          ],
+          "image": "assets/images/articles/screenshot-menopause.jpg"
+        },
+        {
+          "title": "遇到職場霸凌怎麼辦？5 步驟保護自己",
+          "description": "教你如何蒐集資訊、不失理性地照顧自己。",
+          "icon": "",
+          "href": "content.html?page=article-workplace-bullying",
+          "linkLabel": "閱讀文章",
+          "category": "職場人生",
+          "meta": "2024-06-12",
+          "tags": [
+            "職場",
+            "權益"
+          ],
+          "image": "assets/images/articles/screenshot-workplace.jpg"
+        },
+        {
+          "title": "如何建立第二收入？從這 3 件事開始",
+          "description": "從時間盤點、能力整理到小規模行動。",
+          "icon": "",
+          "href": "content.html?page=article-second-income",
+          "linkLabel": "閱讀文章",
+          "category": "第二收入",
+          "meta": "2024-06-10",
+          "tags": [
+            "收入",
+            "成長"
+          ],
+          "image": "assets/images/articles/screenshot-income.jpg"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "className": "home-faq",
+      "eyebrow": "FAQ",
+      "title": "你可能正在想的事",
+      "description": "把常見疑問整理成真實會問出口的問題，先陪你釐清下一步。",
+      "items": [
+        {
+          "question": "我不知道該從哪裡開始，怎麼辦？",
+          "answer": "可以先從目前最卡住的地方開始：身體狀態、工作壓力、收入方向或可用資源。首頁的檢測、資源站與文章都可以當作第一步。"
+        },
+        {
+          "question": "我可以同時找很多種資源嗎？",
+          "answer": "可以。健康管理、職訓補助、職場權益與第二收入常常彼此相關，你可以先蒐集資訊，再依照急迫程度慢慢排序。"
+        },
+        {
+          "question": "網站上的資訊可以取代正式諮詢嗎？",
+          "answer": "不建議取代。網站內容適合做初步整理與方向參考；若牽涉醫療、法律、財務或重大職涯決策，仍建議尋求專業單位協助。"
+        },
+        {
+          "question": "我需要加入 LINE 才能使用這些資源嗎？",
+          "answer": "不用。網站上的公開內容都可以直接瀏覽；加入 LINE 只是方便收到更新、提醒，或在需要時更快找到我。"
+        },
+        {
+          "question": "如果找不到適合我的內容怎麼辦？",
+          "answer": "可以先到文章專區搜尋相關關鍵字，或透過聯絡頁告訴我你遇到的狀況。後續內容也會持續依大家常見需求補上。"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "className": "home-line-cta",
+      "eyebrow": "一起走下一步",
+      "title": "想聊聊你的狀況嗎？",
+      "description": "加入 LINE 好友，獲得專屬資源整理、健康檢測提醒與最新文章通知。",
+      "image": "assets/images/line/screenshot-line.jpg",
+      "imageAlt": "手機 LINE 個人頁面示意圖",
+      "points": [
+        "免費健康檢測與評估",
+        "健康管理諮詢與建議",
+        "人生資源交流與分享",
+        "最新文章與活動通知"
+      ],
+      "primaryButton": {
+        "label": "留下需求給 Erica",
+        "href": "contact.html#cta-form"
+      }
+    }
+  ]
+}

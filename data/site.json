@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "台南小嫂 Erica",
+    "tagline": "陪你找到人生新的選擇",
+    "logo": "assets/images/brand/logo-erica.png"
+  },
+  "navigation": [
+    {
+      "label": "首頁",
+      "href": "index.html"
+    },
+    {
+      "label": "關於 Erica",
+      "href": "about.html"
+    },
+    {
+      "label": "文章專區",
+      "href": "articles.html"
+    },
+    {
+      "label": "聯絡我",
+      "href": "contact.html"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "LINE",
+      "href": "join-line.html",
+      "short": "LINE"
+    },
+    {
+      "label": "Facebook",
+      "href": null,
+      "short": "f"
+    },
+    {
+      "label": "Instagram",
+      "href": null,
+      "short": "ig"
+    },
+    {
+      "label": "Threads",
+      "href": null,
+      "short": "@"
+    },
+    {
+      "label": "Podcast",
+      "href": null,
+      "short": "▶"
+    }
+  ],
+  "footer": {
+    "links": [
+      {
+        "label": "關於 Erica",
+        "href": "about.html"
+      },
+      {
+        "label": "90天健康檢測",
+        "href": "health-check-90.html"
+      },
+      {
+        "label": "人生資源站",
+        "href": "resources.html"
+      },
+      {
+        "label": "文章專區",
+        "href": "articles.html"
+      },
+      {
+        "label": "聯絡我",
+        "href": "contact.html"
+      }
+    ]
+  },
+  "cta": {
+    "line": "加入 LINE 好友，獲得專屬資源整理與最新文章通知"
+  },
+  "leadForm": {
+    "endpoint": "https://script.google.com/macros/s/AKfycbzqdK3JSYbwPMRAXEs00isgWPh5vQ34E4oQIDwRyjef7ZMJR46ZkJWUEZ46QIAw0uq64A/exec",
+    "sheetName": "CTA Leads",
+    "successMessage": "已收到你的訊息，Erica 會再與你聯繫。",
+    "offlineMessage": "表單已建立，待設定 Google Apps Script Web App URL 後即可寫入試算表。"
+  }
+}
